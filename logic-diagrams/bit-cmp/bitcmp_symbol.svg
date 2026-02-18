@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="80"
+   height="80"
+   viewBox="0 0 80 80"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="bitadd_symbol.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showguides="true"
+     showgrid="true"
+     inkscape:zoom="2.138998"
+     inkscape:cx="-76.203905"
+     inkscape:cy="-17.531573"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="1920"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="10"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-50"
+       y="20"
+       id="text8"><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         x="-50"
+         y="20">a</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-50"
+       y="60"
+       id="text9"><tspan
+         sodipodi:role="line"
+         id="tspan9"
+         x="-50"
+         y="60">b</tspan></text>
+    <g
+       id="g11"
+       transform="translate(-10,-10)">
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1"
+         id="rect1"
+         width="60"
+         height="60"
+         x="20"
+         y="20" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1"
+         d="M -20,30 H 20"
+         id="path1"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-opacity:1"
+         d="M -20,70 H 20"
+         id="path7"
+         sodipodi:nodetypes="cc" />
+      <text
+         xml:space="preserve"
+         style="font-size:32px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:4.04391;stroke-opacity:1"
+         x="21.210938"
+         y="60.53125"
+         id="text11"><tspan
+           sodipodi:role="line"
+           id="tspan11"
+           x="21.210938"
+           y="60.53125"
+           style="font-size:32px;stroke-width:4.04391">&lt;=&gt;</tspan></text>
+    </g>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="M -20,66 -10,54"
+       id="path13" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="M -20,26 -10,14"
+       id="path12" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-20"
+       y="50"
+       id="text15"><tspan
+         sodipodi:role="line"
+         id="tspan15"
+         x="-20"
+         y="50">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-20"
+       y="10"
+       id="text14"><tspan
+         sodipodi:role="line"
+         id="tspan14"
+         x="-20"
+         y="10">1</tspan></text>
+    <path
+       style="fill:none;stroke-width:2;stroke-linecap:square;stroke:#000000;stroke-opacity:1"
+       d="M 40,-30 V 9"
+       id="path2" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-opacity:1"
+       d="M 40,110 V 71"
+       id="path3" />
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="26"
+       y="-40"
+       id="text13"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         x="26"
+         y="-40">e<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan17">in</tspan></tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 34,-20 12,10"
+       id="path21" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="48"
+       y="-10"
+       id="text21"><tspan
+         sodipodi:role="line"
+         id="tspan21"
+         x="48"
+         y="-10">1</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-opacity:1"
+       d="M 20,-30 V 9"
+       id="path4" />
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-10"
+       y="-40"
+       id="text5"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         x="-10"
+         y="-40">l<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan4">in</tspan></tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 14,-20 12,10"
+       id="path5" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="28"
+       y="-10"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         x="28"
+         y="-10">1</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-opacity:1"
+       d="M 60,-30 V 9"
+       id="path6" />
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="64"
+       y="-40"
+       id="text12"><tspan
+         sodipodi:role="line"
+         id="tspan12"
+         x="64"
+         y="-40">g<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7">in</tspan></tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 54,-20 12,10"
+       id="path15" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="68"
+       y="-10"
+       id="text18"><tspan
+         sodipodi:role="line"
+         id="tspan18"
+         x="68"
+         y="-10">1</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-opacity:1"
+       d="M 20,110 V 71"
+       id="path18" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:square;stroke-opacity:1"
+       d="M 60,110 V 71"
+       id="path19" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 34,90 12,10"
+       id="path20" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="48"
+       y="100"
+       id="text22"><tspan
+         sodipodi:role="line"
+         id="tspan22"
+         x="48"
+         y="100">1</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 14,90 12,10"
+       id="path22" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="28"
+       y="100"
+       id="text23"><tspan
+         sodipodi:role="line"
+         id="tspan23"
+         x="28"
+         y="100">1</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-opacity:1"
+       d="m 54,90 12,10"
+       id="path23" />
+    <text
+       xml:space="preserve"
+       style="font-size:10px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="68"
+       y="100"
+       id="text24"><tspan
+         sodipodi:role="line"
+         id="tspan24"
+         x="68"
+         y="100">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="26"
+       y="130"
+       id="text26"><tspan
+         sodipodi:role="line"
+         id="tspan26"
+         x="26"
+         y="130">e<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan25">out</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="-16"
+       y="130"
+       id="text28"><tspan
+         sodipodi:role="line"
+         id="tspan28"
+         x="-16"
+         y="130">l<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan27">out</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:20px;font-family:'Liberation Mono';-inkscape-font-specification:'Liberation Mono';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-opacity:1"
+       x="66"
+       y="130"
+       id="text30"><tspan
+         sodipodi:role="line"
+         id="tspan30"
+         x="66"
+         y="130">g<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan31">out</tspan></tspan></text>
+  </g>
+</svg>

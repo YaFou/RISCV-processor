@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = [ "lib", "embedded", "emu" ]
+
+[profile.dev.package.lib]
+opt-level = 3

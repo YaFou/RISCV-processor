@@ -1,0 +1,189 @@
+/* Comments and whitespaces */
+
+WHITESPACE = _{ " " | "\t" }
+COMMENT = _{ "/*" ~ (!"*/" ~ ANY)* ~ "*/" }
+single_line_comment = _{ ("#" | "//") ~ (!NEWLINE ~ ANY)* }
+
+
+/* Primitives */
+
+binary_number = @{ '0'..'1'+ }
+decimal_number = @{ ASCII_DIGIT+ }
+hexadecimal_number = @{ ASCII_HEX_DIGIT+ }
+number = { "-"? ~ (
+	"0b" ~ binary_number |
+	"0x" ~ hexadecimal_number |
+	decimal_number
+) }
+
+label = @{ ASCII_ALPHA ~ (ASCII_ALPHANUMERIC | "_")* }
+relative_label = { decimal_number ~ ("b" | "f") }
+symbol = { relative_label | number | label }
+
+register = @{
+	"x" ~ (
+		"1" ~ '0'..'9' |
+		"2" ~ '0'..'9' |
+		"3" ~ '0'..'1' |
+		'0'..'9'
+	) |
+	"zero" |
+	"ra" |
+	"sp" |
+	"gp" |
+	"tp" |
+	"t" ~ '0'..'6' |
+	"fp" |
+	"s1" ~ '0'..'1' |
+	"s" ~ '0'..'9' |
+	"a" ~ '0'..'7'
+}
+
+offset_reg = _{ (number ~ "(" ~ register ~ ")") | register | number }
+
+
+/* Instructions */
+
+lui = { ^"lui " ~ register ~ "," ~ number }
+auipc = { ^"auipc " ~ register ~ "," ~ number }
+nop = { ^"nop" }
+li = { ^"li " ~ register ~ "," ~ number }
+mv = { ^"mv " ~ register ~ "," ~ register }
+
+// Arithmetic
+addi = { ^"addi " ~ register ~ "," ~ register ~ "," ~ number }
+slti = { ^"slti " ~ register ~ "," ~ register ~ "," ~ number }
+sltiu = { ^"sltiu " ~ register ~ "," ~ register ~ "," ~ number }
+xori = { ^"xori " ~ register ~ "," ~ register ~ "," ~ number }
+ori = { ^"ori " ~ register ~ "," ~ register ~ "," ~ number }
+andi = { ^"andi " ~ register ~ "," ~ register ~ "," ~ number }
+slli = { ^"slli " ~ register ~ "," ~ register ~ "," ~ number }
+srli = { ^"srli " ~ register ~ "," ~ register ~ "," ~ number }
+srai = { ^"srai " ~ register ~ "," ~ register ~ "," ~ number }
+add = { ^"add " ~ register ~ "," ~ register ~ "," ~ register }
+sub = { ^"sub " ~ register ~ "," ~ register ~ "," ~ register }
+sll = { ^"sll " ~ register ~ "," ~ register ~ "," ~ register }
+slt = { ^"slt " ~ register ~ "," ~ register ~ "," ~ register }
+sltu = { ^"sltu " ~ register ~ "," ~ register ~ "," ~ register }
+xor = { ^"xor " ~ register ~ "," ~ register ~ "," ~ register }
+srl = { ^"srl " ~ register ~ "," ~ register ~ "," ~ register }
+sra = { ^"sra " ~ register ~ "," ~ register ~ "," ~ register }
+or = { ^"or " ~ register ~ "," ~ register ~ "," ~ register }
+and = { ^"and " ~ register ~ "," ~ register ~ "," ~ register }
+not = { ^"not " ~ register ~ "," ~ register }
+neg = { ^"neg " ~ register ~ "," ~ register }
+seqz = { ^"seqz " ~ register ~ "," ~ register }
+snez = { ^"snez " ~ register ~ "," ~ register }
+sltz = { ^"sltz " ~ register ~ "," ~ register }
+sgtz = { ^"sgtz " ~ register ~ "," ~ register }
+inc = { ^"inc " ~ register }
+dec = { ^"dec " ~ register }
+
+// Memory
+lb = { ^"lb " ~ register ~ "," ~ offset_reg }
+lh = { ^"lh " ~ register ~ "," ~ offset_reg }
+lw = { ^"lw " ~ register ~ "," ~ offset_reg }
+lbu = { ^"lbu " ~ register ~ "," ~ offset_reg }
+lhu = { ^"lhu " ~ register ~ "," ~ offset_reg }
+sb = { ^"sb " ~ register ~ "," ~ offset_reg }
+sh = { ^"sh " ~ register ~ "," ~ offset_reg }
+sw = { ^"sw " ~ register ~ "," ~ offset_reg }
+
+// Jumps
+jal = { ^"jal " ~ register ~ "," ~ symbol }
+jalr = { ^"jalr " ~ register ~ "," ~ offset_reg }
+j = { ^"j " ~ symbol }
+jr = { ^"jr " ~ offset_reg }
+call = { ^"call " ~ symbol }
+ret = { ^"ret" }
+
+beq = { ^"beq " ~ register ~ "," ~ register ~ "," ~ symbol }
+bne = { ^"bne " ~ register ~ "," ~ register ~ "," ~ symbol }
+blt = { ^"blt " ~ register ~ "," ~ register ~ "," ~ symbol }
+bge = { ^"bge " ~ register ~ "," ~ register ~ "," ~ symbol }
+bltu = { ^"bltu " ~ register ~ "," ~ register ~ "," ~ symbol }
+bgeu = { ^"bgeu " ~ register ~ "," ~ register ~ "," ~ symbol }
+beqz = { ^"beqz " ~ register ~ "," ~ symbol }
+bnez = { ^"bnez " ~ register ~ "," ~ symbol }
+blez = { ^"blez " ~ register ~ "," ~ symbol }
+bgez = { ^"bgez " ~ register ~ "," ~ symbol }
+bltz = { ^"bltz " ~ register ~ "," ~ symbol }
+bgtz = { ^"bltz " ~ register ~ "," ~ symbol }
+bgt = { ^"bgt " ~ register ~ "," ~ register ~ "," ~ symbol }
+ble = { ^"ble " ~ register ~ "," ~ register ~ "," ~ symbol }
+bgtu = { ^"bgtu " ~ register ~ "," ~ register ~ "," ~ symbol }
+bleu = { ^"bleu " ~ register ~ "," ~ register ~ "," ~ symbol }
+
+instruction = {
+	lui |
+	auipc |
+	nop |
+	li |
+	mv |
+	
+	// Arithmetic
+	addi |
+	slti |
+	sltiu |
+	xori |
+	ori |
+	andi |
+	slli |
+	srli |
+	srai |
+	add |
+	sub |
+	sll |
+	slt |
+	sltu |
+	xor |
+	srl |
+	sra |
+	or |
+	and |
+	not |
+	neg |
+	seqz |
+	snez |
+	sltz |
+	sgtz |
+	inc |
+	dec |
+
+	// Memory
+	lb |
+	lh |
+	lw |
+	lbu |
+	lhu |
+	sb |
+	sh |
+	sw |
+
+	// Jumps
+	jal |
+	jalr |
+	j |
+	jr |
+	call |
+	ret |
+
+	beq |
+	bne |
+	blt |
+	bge |
+	bltu |
+	bgeu |
+	beqz |
+	bnez |
+	blez |
+	bgez |
+	bltz |
+	bgtz |
+	bgt |
+	ble |
+	bgtu |
+	bleu
+}
+
+program = { SOI ~ (((label | decimal_number) ~ ":")? ~ instruction? ~ single_line_comment? ~ NEWLINE)* ~ EOI }

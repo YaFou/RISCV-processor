@@ -1,0 +1,15 @@
+`define OP_ALU_ADD 1
+`define OP_ALU_SUB 2
+`define OP_ALU_LT 3
+`define OP_ALU_LTU 4
+`define OP_ALU_GE 5
+`define OP_ALU_GEU 6
+`define OP_ALU_EQ 7
+`define OP_ALU_NE 8
+`define OP_ALU_XOR 9
+`define OP_ALU_OR 10
+`define OP_ALU_AND 11
+`define OP_ALU_SLL 12
+`define OP_ALU_SRA 13
+`define OP_ALU_SRL 14
+`define OP_ALU_MUL 15

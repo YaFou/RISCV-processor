@@ -1,0 +1,8 @@
+[package]
+name = "emu"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+emulator = { path = "../../../emulator", features = [ "stdtimer", "hardexit" ] }
+lib = { path = "../lib" }

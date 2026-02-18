@@ -1,0 +1,13 @@
+[package]
+name = "lib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hal = { path = "../../../hal", default-features = false, features = [ "screen" ] }
+embedded-graphics = { version = "0.8.1", default-features = false }
+tinyqoi = { version = "0.2.0", default-features = false }
+
+[features]
+default = [ "std" ]
+std = [ "hal/std" ]

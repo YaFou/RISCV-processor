@@ -1,0 +1,15 @@
+transcript
+work
+vsim.wlf
+target
+
+SystemVerilog/syn/c5_pin_model_dump.txt
+SystemVerilog/syn/db
+SystemVerilog/syn/DE1_SoC.qpf
+SystemVerilog/syn/incremental_db
+SystemVerilog/syn/riscv.*
+SystemVerilog/rom/*_data.txt
+SystemVerilog/rom/*_data.mif
+
+assembler/input.txt
+assembler/input.mif
